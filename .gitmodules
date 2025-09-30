@@ -1,0 +1,9 @@
+[submodule "micro-templating.c"]
+	path = micro-templating.c
+	url = https://github.com/San7o/micro-templating.c.git
+[submodule "lkde-tool"]
+	path = lkde-tool
+	url = https://github.com/San7o/lkde-tool
+[submodule "micro-timerd"]
+	path = micro-timerd
+	url = https://github.com/San7o/micro-timerd.git
