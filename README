@@ -1,5 +1,5 @@
 micro-tools
------------
+===========
 
 A collection of useful tools for programmers to solve programmer
 problems. Mostly written in C99.
@@ -15,11 +15,17 @@ Tools
 - micro-templating.c:
      A simple tool to generate a file from a template, in ~200 lines
      of code.
-     
+
+         https://github.com/San7o/micro-templating.c/
+
 - micro-timerd:
      Client-server application to start, stop and list timers.
-     
+
+         https://github.com/San7o/micro-timerd/
+
 - lkde-tool:
      an useful tool to develop and test kernel patches and
      applications in multiple kernel branches, trees, architectures
      and configurations.
+
+         https://github.com/San7o/lkde-tool
