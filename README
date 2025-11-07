@@ -23,6 +23,11 @@ Tools
 
          https://github.com/San7o/micro-timerd/
 
+- micro-sprite:
+      Simple drawing tool.
+
+         https://github.com/San7o/micro-sprite.git
+
 - lkde-tool:
      an useful tool to develop and test kernel patches and
      applications in multiple kernel branches, trees, architectures

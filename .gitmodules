@@ -7,3 +7,6 @@
 [submodule "micro-timerd"]
 	path = micro-timerd
 	url = https://github.com/San7o/micro-timerd.git
+[submodule "micro-sprite"]
+	path = micro-sprite
+	url = https://github.com/San7o/micro-sprite.git
